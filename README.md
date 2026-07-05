@@ -70,10 +70,10 @@ MIT
 
 ## Author Information
 
-This role was created by Brett Buskirk for RC Journey.
+This role was created by Brett Buskirk.
 
 ## Galaxy Tags
 
 ```
-networking, network, tools, diagnostics, net-tools, traceroute, netcat, iproute2, system, utility, admin
+networking, network, tools, diagnostics, net-tools, traceroute, iproute2, system, utility, admin
 ```
